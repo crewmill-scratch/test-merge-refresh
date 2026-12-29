@@ -1,4 +1,4 @@
-name: Check 2
+name: Check 3
 on:
   pull_request:
     types: [opened, reopened, synchronize]
